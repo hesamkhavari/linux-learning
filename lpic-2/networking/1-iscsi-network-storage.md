@@ -1,5 +1,4 @@
 # iSCSI Network Storage
-
 ## 1. Overview
 
 iSCSI (Internet Small Computer Systems Interface) is a network storage protocol.
